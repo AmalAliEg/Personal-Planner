@@ -1,0 +1,661 @@
+Company,Variation,date joined,Country,City,Industry,select investors ,التخصصات المتاحة (SW / Embedded / Testing),المطلوب والأدوات للتأهل (بناءً على متطلبات الشركة),خطوات التحضير والتقديم للحصول على Interview
+Anthropic,$965,02/03/2023,United States,San Francisco,Enterprise Tech,Google,Software Engineering,"إتقان لغة Python (أساسية في التقييم)
+بناء أنظمة برمجية موجهة للكائنات (OOP) ومعالجة الحالات الحدية (Edge cases)
+مساهمات مفتوحة المصدر أو أبحاث مستقلة.","تجهيز CV يبرز المشاريع المفتوحة المصدر 
+ اجتياز اختبار CodeSignal (90 دقيقة من 4 مستويات برمجية واقعية)
+مكالمة Recruiter 
+مقابلة Hiring Manager 
+4-5 جولات تقنية عبر Google Meet."
+OpenAI,$840,7/22/2019,United States,San Francisco,Enterprise Tech,Khosla Ventures\n Thrive Capital\n Sequoia Capital,"Software Engineering
+ Testing (Test Coverage)","كتابة كود عالي الجودة والأداء
+تغطية اختبارات شاملة (Good Test Coverage)
+فهم أبحاث ومنشورات OpenAI
+سرعة التعلم والتكيف مع المجالات الجديدة.","التقديم عبر الموقع الرسمي بالـ CV
+مكالمة تعريفية
+تقييم مهاري (Pair coding أو Take-home project)
+مقابلات نهائية (4-6 ساعات مع 4-6 أشخاص)
+مراجع مهنية (References)."
+ByteDance,$480,04/07/2017,China,Beijing,Media & Entertainment,Sequoia Capital China\n SIG Asia Investments\n Sina Weibo\n SoftBank Group,Software Engineering,"إتقان هياكل البيانات والخوارزميات (DSA)
+تصميم الأنظمة (System Design)
+أساسيات أنظمة التشغيل والشبكات
+القدرة على تحسين تعقيد الوقت والذاكرة.","التقديم بالـ CV 
+مكالمة Recruiter 
+اختبار أونلاين (OA) 
+جولتان Live Coding 
+جولة System Design 
+مقابلة Hiring Manager 
+جولة HR وByteStyle (تستغرق 4-6 أسابيع)."
+Databricks,$190,02/05/2019,United States,San Francisco,Enterprise Tech,Andreessen Horowitz\n New Enterprise Associates\n Battery Ventures,Software Engineering,"مهارات هندسة البرمجيات والبيانات
+حل المشكلات التقنية
+أمثلة عملية موثقة للتحديات الهندسية السابقة.","التقديم عبر بوابة الوظائف بالـ CV 
+التأكد من عدم وجود تعارض أو قيود عدم منافسة في عقد العمل الحالي 
+تجهيز بيئة فيديو احترافية للمقابلات السلوكية والتقنية (تستغرق 2-3 أشهر)."
+Stripe,$159,1/23/2014,United States,San Francisco,Financial Services,Khosla Ventures\n LowercaseCapital\n capitalG,"Software Engineering
+ Testing / Debugging","كتابة كود نظيف مقروء مدعوم بالاختبارات (Readable code with tests)
+مهارات متقدمة في تتبع الأخطاء (Debugging) وقراءة Stack traces
+تصميم الأنظمة والتكامل البرمجي (API Integration).","التقديم بالـ CV 
+مكالمة Recruiter 
+مقابلة تقنية هاتفية 
+5 جولات نهائية عن بُعد (Coding\n Bug Bash\n Integration\n System Design\n Behavioral) 
+مطابقة الفريق (Team matching)."
+Blue Origin,$140.0,9/25/26,United States,Kent,Industrials,Jeff Bezos\n Undisclosed Investors,"Software Engineering
+ Embedded
+ Testing (Test Engineer)","تصميم خطط وإجراءات الاختبار للأنظمة والمكونات
+أنظمة جمع البيانات (DAQ)
+الحساسات (Pressure\n Temperature\n Strain gauges\n Accelerometers)
+تحليل البيانات الإحصائي
+وتجارب Hardware-in-the-loop.","التقديم أونلاين (يشترط غالباً تصريح عمل أمريكي / US Person لقطاع الفضاء) 
+مكالمة Recruiter 
+مقابلتان تقنيتان (30 دقيقة لكل منهما) 
+يوم مقابلات كامل يتضمن عرضاً تقديمياً لمدة ساعة لمشروع اختبار سابق."
+Revolut,$115,4/26/2018,United Kingdom,London,Financial Services,Index Ventures\n DST Global\n Ribbit Capital,"Software Engineering
+ Testing (Unit Testing)","كتابة كود بمستوى الإنتاج (Production-grade) مغطى باختبارات الوحدة (Unit Tests)
+التعامل مع التزامن والخيوط (Thread-safe / Lock-free)
+قواعد البيانات SQL والمعاملات (ACID\n Locking)
+وتصميم الأنظمة.","التقديم بالـ CV 
+مكالمة Recruiter 
+تحدي برمجي أونلاين (مثل بناء Load Balancer أو Money Transfer Service) 
+نقاش تقني في قواعد البيانات 
+جولة System Design."
+DeepSeek,$89.64,6/16/2026,China,Hangzhou,Enterprise Tech,Alibaba Group\n CATL\n Guozhitou Private Equity Fund Management,Software Engineering (AI / Systems),"إتقان Python وPyTorch
+كتابة كود عالي الكفاءة للأداء والذاكرة (GPU memory / KV-cache)
+فهم معماريات نماذج اللغة (MoE\n MLA)
+والقدرة على ترجمة المعادلات البحثية إلى كود.","التقديم بالـ CV 
+مكالمة Recruiter 
+فحص تقني مباشر 
+جولة كودينج حية بـ PyTorch 
+تصميم أنظمة منخفضة التأخير (Low-latency inference) 
+نقاش بحثي مع الفريق."
+Ramp,$61.85,3/29/2021,United States,New York,Enterprise Tech,D1 Capital Partners\n Stripe\n Coatue Management,Software Engineering,"بناء أنظمة مالية (Ledgers\n Rate-limiting\n Transaction processing)
+هندسة برمجية نظيفة
+مهارات تحليل الشبكة والـ DOM (لاختبار CTF).","اجتياز بوابة التقديم الأولية (لغز CTF عبر البريد أو اختبار CodeSignal لمدة 90 دقيقة من 4 مستويات) 
+مكالمة Recruiter (25-30 دقيقة) 
+مقابلة تقنية هاتفية (Live Coding) 
+جولات Onsite."
+Cognition,$48,4/24/2024,United States,San Francisco,Enterprise Tech,Founders Fund\n Khosla Ventures,Software Engineering,"حل المشكلات الخوارزمية (LeetCode Medium)
+تصميم الأنظمة الموزعة والتعامل مع التعديل المتزامن (Concurrent editing)
+مهارات Root Cause Analysis وتتبع الأخطاء.","التقديم بالـ CV
+ مكالمة Recruiter 
+جولة Coding Screen 
+جولة System Design 
+جولة Onsite Coding & Debugging 
+جولة سلوكية (STAR)."
+Fireworks,$40,10/28/2025,United States,Redwood City,Enterprise Tech,Evantic Capital\n Index Ventures\n Sequoia Capital,Software Engineering,"هياكل البيانات والخوارزميات (Intervals\n Graphs)
+وللبنية التحتية: Kubernetes
+CI/CD
+NVIDIA GPU plugins
+JavaScript event loop
+وبناء تطبيقات على APIs.","مكالمة Recruiter (30 دقيقة)
+مقابلة تقنية هاتفية (1-2 جلسة)
+مشروع عملي منزلي (Take-home app على Fireworks API لبعض الأدوار)
+جولة Coding
+جولة System Design
+2-4 مقابلات سلوكية."
+Kalshi,$40,6/25/2025,United States,New York,Enterprise Tech,Sequoia Capital,"Software Engineering
+ Testing (A/B Testing)","خبرة 4
+سنوات
+إتقان Golang أو Java
+تصميم REST APIs
+قواعد بيانات PostgreSQL\n MySQL\n MongoDB
+وأنظمة WebSockets وAWS/GCP.","التقديم بالـ CV على بوابة الوظائف
+مراجعة السيرة الذاتية
+جولات تقنية في الـ Backend وتصميم الأنظمة منخفضة التأخير."
+Moonshot AI,$50,2/19/2024,China,Beijing,Consumer & Retail,HongShan\n Jinfu Investment\n ZhenFund,Software Engineering,هندسة البرمجيات وهندسة البيانات المرتبطة ببنية نماذج اللغة الكبيرة (LLM Prefill/Decode).,غير متاح
+Ripple,$40,12/20/2019,United States,San Francisco,Financial Services,IDG Capital\n Venture51\n Lightspeed Venture Partners,"Software Engineering
+ Testing / Bugfixing","كتابة الكود
+تصميم الأنظمة
+معمارية المنتجات
+مهارات إصلاح الأخطاء (Bug squash / Bugfixing)
+وبناء خطوط بيانات مع التحقق الآلي (Automated validation checks).","التقديم بالـ CV
+جولات برمجة (Coding)
+جولة إصلاح أخطاء (Bugfixing)
+تصميم أنظمة (System Design)
+مقابلات سلوكية."
+Project Prometheus,$41.0,4/23/2026,United States,San Francisco,Enterprise Tech,ARCH Venture Partners\n BlackRock\n DST Global,"Software Engineering
+ Embedded
+ Testing / Validation","تطوير أنظمة الذكاء الاصطناعي للبيئات الفيزيائية (Physical AI)
+تكامل البرمجيات مع الهاردوير والروبوتات
+الأنظمة المدمجة (Edge & Embedded AI)
+ودورات الاختبار والتحقق الصناعي.",غير متاح
+Figure,$39,2/23/2024,United States,San Jose,Industrials,Intel Capital\n Parkway VC\n Amazon Industrial Innovation Fund,"Software Engineering
+ Embedded (Control Loops)","برمجة أنظمة التحكم في الزمن الحقيقي (Real-time control loops بمعدل 200Hz و1kHz)
+معالجة بيانات الحساسات (VLA)
+والتعامل مع الروبوتات البشرية (Humanoid hardware).","التقديم بالـ CV
+مقابلات تقنية متخصصة في التحكم الفيزيائي
+معالجة بيانات الحساسات
+والبرمجة منخفضة التأخير."
+Canva,$32,2018-08-01,Australia,Surry Hills,Enterprise Tech,Sequoia Capital China\n Blackbird Ventures\n Matrix Partners,Software Engineering,"مهارات هندسة البرمجيات وحل المشكلات التقنية
+أمثلة عملية لمشاريع سابقة وفق إطار Skills Hiring Framework.","مكالمة Zoom مع التوظيف (تتضمن أسئلة تقنية للمهندسين)
+مقابلة تقنية مع زميل (Peer-to-peer problem solving)
+مقابلة نهائية مدتها 3 ساعات تجمع بين حل المشكلات والأسئلة السلوكية."
+Fanatics,$31,06/06/2012,United States,Jacksonville,Consumer & Retail,SoftBank Group\n Andreessen Horowitz\n Temasek Holdings,Software Engineering,"أساسيات علوم الحاسب (OS: Semaphore vs Mutex\n Linux scheduling)
+البرمجة كائنية التوجه (OOP: C\n\n/Java)
+وهياكل البيانات والخوارزميات.","فرز السيرة الذاتية
+اختبار قدرات وبرمجة على HackerEarth
+مقابلة تقنية عبر Zoom وCodePad
+مقابلة HR."
+Safe Superintelligence,$30,09/04/2024,United States,Palo Alto,Enterprise Tech,Sequoia Capital\n DST Global\n Andreessen Horowitz,Software Engineering (Training Infra / Evaluations),"خبرة عميقة في البنية التحتية للتدريب (Training infrastructure)
+هندسة الأبحاث
+التقييمات (Evaluations)
+وأمان الذكاء الاصطناعي
+والقدرة على العمل المستقل في فريق صغير.","التقديم بالـ CV
+تجهيز 3 قصص موثقة بالأرقام عن مشاريع مكتملة
+مقابلات مطولة تركز على الشخصية والدوافع والعمق التقني."
+OKX,$25,03/05/2026,Seychelles,Mahe,Financial Services,Morningstar Ventures,"Software Engineering
+ Testing (Edge Cases / Stress Testing)","تصميم الأنظمة القابلة للتوسع (Queues\n Rate limits\n Circuit breakers\n Idempotency)
+الخوارزميات (Sliding window)
+واختبار الحالات الحدية واختبارات الضغط (Stress testing).","التقديم بالـ CV
+جولة تصميم أنظمة (System Design)
+جولة برمجة وتفكير في الحالات الحدية وقابلية التوسع."
+Cohere,$25.54,05/02/2023,Canada,Toronto,Enterprise Tech,Index Ventures\n Salesforce Ventures\n Section 32,Software Engineering,"الخوارزميات والتفكير المنطقي
+تصميم أنظمة تطبيقات الذكاء الاصطناعي (RAG\n APIs\n Caching\n Async processing)
+وتقليل زمن الاستجابة (Latency).","مكالمة HR
+اختبار برمجي أونلاين (OA)
+مقابلات افتراضية (VO) تشمل البرمجة
+تصميم الأنظمة
+وتحديات تطبيقية في الذكاء الاصطناعي."
+Zipline,$21.5,5/20/2019,United States,South San Francisco,Industrials,Sequoia Capital\n Baillie Gifford & Co.\n Google Ventures,"Software Engineering
+ Embedded
+ Testing (Test Infrastructure)","خبرة 4
+سنوات في الأنظمة الحرجة للسلامة (Safety-critical)
+إتقان Python وpytest
+اختبار أنظمة Rust و/أو C المدمجة (Embedded)
+خبرة واسعة في CI/CD.","التقديم عبر بوابة الوظائف بالـ CV
+مقابلات تقنية في بناء أطر الاختبار للأنظمة المدمجة والسحابية وإدارة التتبع (Debuggability)."
+Etched,$21,1/13/2026,United States,San Jose,Industrial,Primary Venture Partners\n Positive Sum,"Software Engineering
+ Embedded (Firmware / Drivers)
+ Verification","أدوات تحليل الأداء (perf\n Tracy\n VTune\n Nsight)
+تطوير تعريفات النواة (Linux/Windows kernel drivers)
+بروتوكول PCIe
+البرمجة المدمجة/Firmware
+ولغات التحقق من الهاردوير (Verilog/VHDL).","التقديم عبر الموقع الرسمي (العمل حضوري بالكامل في San Jose)
+مقابلات تقنية متعددة التخصصات تشمل الهاردوير والبرمجيات منخفضة المستوى."
+Mercor,$20,1/27/2025,United States,San Francisco,Enterprise Tech,Felicis\n Benchmark,"Software Engineering
+ Testing / Code Review","هندسة الـ Backend والأنظمة الموزعة
+التعامل مع التزامن (Concurrent caching)
+Idempotency في أنظمة الدفع
+ومراجعة الأكواد واختبارها.","التقديم عبر المنصة
+مقابلة ذكاء اصطناعي متخصصة بالدور (حوالي 20 دقيقة
+يُحظر فيها استخدام LLMs)
+جلسة مراجعة كود حية (30 دقيقة)."
+Epic Games,$22.5,10/26/2018,United States,Cary,Media & Entertainment,Tencent Holdings\n KKR\n Smash Ventures,"Software Engineering
+ Embedded
+ Testing (QA Engineer & QA Automation)","هندسة البرمجيات
+أتمتة الاختبارات (QA Automation)
+والأنظمة المدمجة (تتوفر أدوار QA Engineer وQA Automation Engineer وSoftware Engineer).",غير متاح
+The Boring Company,$23,4/20/2022,United States,Bastrop,Industrials,VY Capital\n 8VC\n Craft Ventures,"Software Engineering
+ Embedded
+ Testing (Test Engineer)","أساسيات علوم الحاسب بعمق: إدارة الذاكرة والمؤشرات في لغة C (Memory management & pointers)
+وأنظمة التشغيل (Operating Systems) والأنظمة المدمجة.","التقديم بالـ CV
+جولة أولى سلوكية/ثقافة العمل
+جولة تقنية ثانية مع مهندس حالي (أسئلة عميقة في C وأنظمة التشغيل)
+زيارة ومقابلة ميدانية (Onsite)."
+Perplexity,$20,4/23/2024,United States,San Francisco,Enterprise Tech,New Enterprise Associates\n Institutional Venture Partners\n NVentures,Software Engineering,"إثبات تفوق تقني عملي عبر مشاريع سابقة
+إلمام قوي باستخدام أدوات الذكاء الاصطناعي وتطبيقاته الحديثة (AI productivity & prototyping tools)
+والقدرة على العمل عبر مختلف طبقات النظام.","التقديم أونلاين وتخصيص الـ CV للمشاريع ذات الصلة (يُفضل التواجد الحضوري 4 أيام أسبوعياً قرب المكاتب أو التقديم لأقرب منطقة زمنية عن بُعد)
+مكالمة Recruiter
+مقابلة برمجة تقنية
+4-5 مقابلات Onsite
+مقابلة نهائية مع أحد المؤسسين."
+Helsing,$18,9/14/2023,Germany,Munchen,Enterprise Tech,,"Software Engineering
+ Embedded
+ Testing / Verification","مشروع تقني متكامل (كود أو دائرة إلكترونية أو محاكاة) يثبت العمق الهندسي
+القدرة على تتبع المدخلات عبر النظام
+وإجراء فحوصات تحقق قابلة للتكرار (Reproducible checks).","التقديم بالـ CV
+تحضير عرض تقني عملي لمدة 10 دقائق لمشروع حقيقي نفذته بنفسك (ضمن جولة Bring Something Awesome) يوضح المشكلة
+المخطط الهندسي
+القرارات الصعبة
+والفحوصات التي تضمن جودة النتيجة."
+Deel,$17.5,4/21/2021,United States,San Francisco,Enterprise Tech,Andreessen Horowitz\n Spark Capital\n Y Combinator,"Software Engineering
+ Testing (QA Specialist / Automation)","تصميم حالات الاختبار (Test cases)
+الاختبار اليدوي والآلي باستخدام أطر مثل Selenium وCucumber
+العمل ضمن بيئة Agile
+وتوثيق الأخطاء بوضوح (Bug triaging).","التقديم عبر الموقع الرسمي بالـ CV (الشركة تعتمد العمل عن بُعد عالمياً ولا تشترط دائماً الانتقال لمقر محدد)
+مقابلات تركز على منهجية تصميم الاختبارات\n أتمتة العمليات\n وإدارة الأولويات تحت الضغط."
+Fluidstack,$18.0,01/01/2026,United Kingdom,London,Enterprise Tech,Google\n Jane Street Group\n Situational Awareness,Software Engineering (Infrastructure / Cloud / SCADA),"هندسة البنية التحتية السحابية ومراكز البيانات
+تصميم الأنظمة (System Design)
+والقدرة العالية على تحمل المسؤولية (Ownership) والعمل في بيئة سريعة الإيقاع.","التقديم بالـ CV
+جولة سلوكية/قيادية مكثفة تركز على الـ Ownership وسرعة التنفيذ
+جولة تصميم أنظمة (System Design) ومقابلات تقنية للبنية التحتية."
+Miro,$17.50,01/05/2022,United States,San Francisco,Enterprise Tech,Accel\n AltaIR Capital\n Technology Crossover Ventures,Software Engineering,"إتقان Java أو TypeScript أو JavaScript
+حل المشكلات الخوارزمية (LeetCode Medium)
+وتصميم الأنظمة الموزعة والتزامن الفوري (Real-time collaboration & low latency).","إرسال CV وCover Letter باللغة الإنجليزية متوافقين مع ATS
+6 جولات: مكالمة Recruiter
+اختبار Coding Screen
+جولة System Design
+جولة Onsite Coding
+جولتان سلوكيتان/قياديتان (STAR)."
+Xiaohongshu,$17,3/31/2016,China,Shanghai,Media & Entertainment,GGV Capital\n ZhenFund\n Tencent,Software Engineering,"إتقان هياكل البيانات والخوارزميات (Arrays\n Heaps\n Priority Queues)
+البرمجة المتزامنة (Concurrency & Synchronization)
+وتحسين تعقيد الوقت والذاكرة.","التقديم عبر بوابة الوظائف بالـ CV
+اختبارات ومقابلات برمجية تركز على الخوارزميات وهندسة الأنظمة المتزامنة."
+Rippling,$16.8,08/04/2020,United States,San Francisco,Enterprise Tech,Initialized Capital\n Y Combinator\n Kleiner Perkins Caufield & Byers,Software Engineering,"أساسيات هياكل البيانات (Stacks\n Queues\n Merging streams)
+التصميم كائني التوجه (OOD)
+تصميم REST APIs نظيفة مع دعم Idempotency
+وأساسيات الأنظمة الموزعة.","التقديم بالـ CV
+مكالمة Recruiter
+مقابلة تقنية هاتفية (حل مشكلات هياكل البيانات ومناقشة المقايضات)
+جولة تصميم الأنظمة والمعمارية (Systems/Architecture)
+جولات نهائية."
+Fal,$16,7/31/2025,United States,San Francisco,Enterprise Tech,Andreessen Horowitz\n Notable Capital\n Meritech Capital Partners,Software Engineering,"إتقان TypeScript\n Python\n PostgreSQL\n Next.js
+خبرة في الحوسبة السحابية
+Kubernetes
+منصات Serverless
+وأدوات المراقبة (Logs\n Metrics\n Tracing).","التقديم بالـ CV
+مقابلات تقنية في بناء الـ APIs وتصحيح الأخطاء عبر طبقات البنية التحتية والواجهة الخلفية والعمل مع أحمال الذكاء الاصطناعي."
+Helion Energy,$15.5,2021-05-11,United States,Everett,Industrials,Mithril Capital Management\n Y Combinator\n Capricorn Investment Group,"Software Engineering
+ Embedded
+ Testing (Test Engineer)",خبرة عملية في المشاريع الهندسية والصناعية ذات الصلة والقدرة على شرح مشروعين أو ثلاثة من البداية للنهاية.,"التقديم بالـ CV
+4 مراحل تستغرق نحو أسبوعين: مكالمة Recruiter (30 دقيقة)
+مقابلة Hiring Manager (45 دقيقة)
+جولة تقنية (60 دقيقة)
+جولة نهائية مع القيادة العليا (60 دقيقة)."
+DJI Innovations,$15,1/23/2015,China,Shenzhen,Industrials,Accel Partners\n Sequoia Capital,"Software Engineering
+ Embedded (Firmware / RTOS / Embedded Linux)
+ Testing (Flight Control Testing)","إتقان FreeRTOS (إدارة المهام والأولويات)
+بروتوكولات I2C وSPI وUART (بناء Ring buffers)
+تتبع استدعاءات النظام في Embedded Linux
+معالجة بيانات الحساسات (Gyroscope/Accelerometer)
+واختبار كود التحكم في الطيران.","التقديم لدور واحد فقط عبر الموقع بالـ CV (يمكن التقديم لوظيفة واحدة فقط في المرة الواحدة)
+فحص HR
+اختبار تقييم وبرمجة أونلاين
+حوالي 3 جولات تقنية عميقة جداً في مشاريعك وأساسيات الهاردوير والبرمجيات المدمجة."
+Sierra,$15.8,10/28/2024,United States,San Francisco,Enterprise Tech,Benchmark\n Sequoia Capital\n Greenoaks,"Software Engineering
+ Testing / Evaluation Frameworks","بناء أنظمة وكلاء الذكاء الاصطناعي (AI Agents)
+التعامل مع حالات فشل النماذج وتقليل زمن الاستجابة
+وبناء أطر تقييم واختبار لجودة استجابات الوكلاء (Agent Evaluation Frameworks).","التقديم بالـ CV
+مكالمة Recruiter (25-30 دقيقة)
+جولة تصميم أنظمة الوكلاء (60 دقيقة بدلاً من اختبار الكود التقليدي)
+اختبار عملي منزلي مدفوع الأجر (Paid Async Take-Home) لبناء وكيل أو إطار تقييم."
+ClickHouse,$15,10/28/2021,United States,Redwood City,Enterprise Tech,Lightspeed Venture Partners\n Almaz Capital Partners\n Altimeter Capital,Software Engineering,"إتقان SQL المتقدم
+هياكل البيانات والخوارزميات
+تصميم نماذج البيانات (Data Modeling)
+وخبرة عملية في Kubernetes وDevOps.","التقديم عبر الموقع الرسمي بالـ CV
+مكالمة أولية مع Recruiter
+مقابلة فيديو تقنية (ساعة واحدة) تتضمن استعراض الـ CV وأسئلة في Kubernetes وهندسة البرمجيات."
+Modal,$15.75,9/29/2025,United States,New York,Enterprise Tech,Accel\n Bain Capital Ventures\n General Catalyst,Software Engineering (Distributed Systems / Infrastructure),"إتقان Python وRust معاً
+فهم عميق للحاويات (Docker\n Kubernetes\n cgroups\n namespaces)
+بروتوكول gRPC وHTTP/2
+وبناء الأنظمة منخفضة التأخير.","التقديم بالـ CV (يفضل وجود مساهمات مفتوحة المصدر في Rust أو Python)
+مكالمة Recruiter (30 دقيقة)
+مقابلة تقنية (60 دقيقة: بناء مكون نظام أو تصحيح أخطاء كود)
+4 جولات Onsite (أنظمة موزعة\n أداء منخفض المستوى\n مشكلة عملية\n ثقافة العمل)."
+Discord,$15,4/20/2018,United States,San Francisco,Media & Entertainment,Benchmark\n Greylock Partners\n Tencent Holdings,Software Engineering,"بناء خوادم محادثة متعددة العملاء (TCP / WebSockets)
+أنظمة الرسائل الفورية (Kafka\n RabbitMQ\n NATS)
+قواعد بيانات موزعة
+وأدوات تتبع الأداء (OpenTelemetry\n Prometheus\n Grafana).","التقديم بالـ CV
+مكالمة Recruiter (30 دقيقة)
+مقابلة مع Hiring Manager
+اختبار عملي موقوت (45-60 دقيقة على CoderPad/HackerRank لبناء خادم محادثة أو حل خوارزميات مع كتابة حالات اختبار)
+5 جولات Virtual Onsite (حوالي 6 ساعات)."
+Harvey,$15.6,7/23/2024,United States,San Francisco,Enterprise Tech,OpenAI Startup Fund\n Kleiner Perkins\n Sequoia Capital,Software Engineering,"هندسة البرمجيات
+حل المشكلات البرمجية
+وتصميم الأنظمة (System Design).","التقديم بالـ CV
+جولات برمجة (Coding rounds)
+تصميم أنظمة (System Design)
+نقاش عميق في المشاريع السابقة والدوافع."
+OpenEvidence,$15,2/19/2025,United States,Cambridge,Healthcare & Life Sciences,Sequoia Capital,Software Engineering,"خبرة 3-5
+سنوات في هندسة البرمجيات
+القدرة على فهم الأنظمة المعقدة وتحديد السبب الجذري للأعطال (Root cause analysis)
+والالتزام بمعايير الموثوقية والأمان في بيئة الرعاية الصحية.","التقديم بالـ CV وCover Letter
+مقابلات تقنية وتقييم القدرة على التعامل مع الأنظمة الحرجة والتواصل مع الفرق التقنية والطبية."
+Trade Republic,$14.65,5/20/2021,Germany,Berlin,Financial Services,Founders Fund. Accel\n Creandum,Software Engineering,"بناء واجهات برمجية (APIs) وأنظمة مالية عالية الاعتمادية (Atomicity\n Idempotency)
+معالجة التدفقات (Streams)
+وتصميم الأنظمة الموزعة منخفضة التأخير.","إرسال CV وCover Letter بالإنجليزية
+مكالمة تعريفية (15 دقيقة)
+مشروع منزلي (Take-home لمدة 5 أيام لبناء APIs أو تطبيق WebSockets)
+مقابلة تقنية لمناقشة كود المشروع
+جولة System Design
+جولة سلوكية (تستغرق 3-8 أسابيع)."
+Skild AI,$14,2024-09-07,United States,Pittsburgh,Industrials,CRV\n General Catalyst\n Menlo Ventures,"Software Engineering
+ Embedded / Robotics AI","إتقان Python وPyTorch (بناء مكونات التعلم العميق من الصفر بدون مساعدة AI)
+الرؤية الحاسوبية
+المحاكاة للواقع (NVIDIA Isaac)
+وهياكل البيانات والخوارزميات.","التقديم فور نشر الوظيفة على الموقع (يفضل الحصول على Referral من موظف بالشركة\n ويشترط تصريح عمل أمريكي للوظائف في أمريكا)
+مكالمة Recruiter (30 دقيقة)
+جولة كودينج حية على CoderPad
+جولات تقنية وسلوكية نهائية."
+Anduril,$14,2019-11-09,United States,Irvine,Industrials,Andreessen Horowitz\n Founders Fund\n Revolution Ventures,"Software Engineering
+ Embedded (Flight Software / C)
+ Testing","للبرمجيات المدمجة: تصحيح أخطاء لغة C (C debugging) وأساسيات الذاكرة (Heap vs Stack)؛ وللبرمجيات العامة: حل المشكلات على مراحل (Multi-phase coding)
+التصميم كائني التوجه (OOD)
+وتصميم الأنظمة.","شرط إلزامي: أن يكون المتقدم مواطناً أمريكياً أو حاملاً للجرين كارد (US Person) ومؤهلاً للتصريح الأمني (Security Clearance) بسبب قيود التصدير الدفاعية الأمريكية
+مكالمة Recruiter (30-45 دقيقة)
+اختبار تقني حي على HackerRank (45-60 دقيقة)
+مقابلة Hiring Manager
+4 جولات نهائية."
+Castelion,$13.0,8/19/26,United States,El Segundo,Industrials,Altimeter Capital\n Andreessen Horowitz\n Carlyle,"Software Engineering
+ Embedded (Flight Systems / Linux Kernel / Drivers)
+ Testing","تطوير واختبار برمجيات أنظمة الطيران (Flight systems)
+تطوير نواة لينكس وتعريفات الهاردوير (Linux kernel & drivers: UART\n I2C)
+بروتوكولات الشبكات (TCP\n UDP)
+وبناء نماذج أولية للتحقق من التصميم.","التقديم عبر الموقع الرسمي بالـ CV (يشترط استيفاء متطلبات EAR/ITAR وتصريح الوصول للمعلومات الخاضعة للرقابة التصديرية الأمريكية)
+مقابلات تقنية في البرمجة منخفضة المستوى وأنظمة الطيران."
+Poolside,$13,2024-02-10,United States,San Francisco,Enterprise Tech,Felicis\n Redpoint Ventures\n HSBC Venture Capital,Software Engineering (Infrastructure / Backend / Developer Tooling),"بناء خدمات Backend وأدوات CLI
+إتقان Python (uv/pip/Poetry) وGo
+أنظمة البناء Bazel
+خطوط CI/CD (Buildkite)
+خدمات AWS وTerraform/OpenTofu
+وأدوات المراقبة والاستجابة للحوادث.","التقديم عبر الموقع الرسمي بالـ CV 
+مكالمة تعريفية مع قائد الفريق (Team lead) 
+مقابلات تقنية مع فريق الهندسة 
+مكالمة ملاءمة الفريق مع People team 
+مقابلة نهائية مع أحد المهندسين المؤسسين."
+Scale,$13.8,2019-05-08,United States,San Francisco,Enterprise Tech,Accel\n Y Combinator\n Index Ventures,Software Engineering,"الخبرة العملية ذات الصلة وهندسة البرمجيات وتطبيقات الذكاء الاصطناعي
+والقدرة على شرح مشروعين أو ثلاثة بعمق تقني والتفكير بصوت عالٍ أثناء حل المشكلات.","التقديم بالـ CV (يفضل التواصل مع مسؤول التوظيف)
+5 مراحل تستغرق ~21 يوماً: مكالمة Recruiter (30 دقيقة)
+مقابلة Hiring Manager (45 دقيقة)
+مقابلة تقنية (60 دقيقة)
+Panel Interview (90 دقيقة)
+جولة نهائية/تنفيذية (45 دقيقة)."
+OpenSea,$13.30,7/20/2021,United States,New York,Media & Entertainment,Andreessen Horowitz\n Thirty Five Ventures\n Sound Ventures,Software Engineering (Frontend / Backend / Distributed Jobs),"إتقان JavaScript/React (أو لغات الـ Backend)
+معالجة الحالات الحدية (Edge cases)
+وتصميم الأنظمة الخلفية وقوائم الانتظار (Queues\n Retry job systems\n Databases).","التقديم أونلاين بالـ CV
+مكالمة Recruiter
+فحص تقني (Coding / Pair programming)
+نصف يوم مقابلات افتراضية (Coding\n System Design\n Behavioral/Values)."
+Mistral AI,$24.38,2023-10-12,France,Paris,Enterprise Tech,Lightspeed Venture Partners\n General Catalyst\n Andreessen Horowitz,Software Engineering (AI / Systems),"إتقان Python وخلفية قوية في تعلم الآلة (ML)
+فهم النماذج مفتوحة الأوزان (Open-weight models مثل Mixtral) وواجهة La Plateforme API
+واتخاذ قرارات معمارية تحت القيود.","التقديم بالـ CV (مع إبراز المساهمات مفتوحة المصدر أو الأبحاث المنشورة والقدرة على العمل بتوقيت أوروبا)
+مكالمة Recruiter (20-30 دقيقة)
+مقابلة Hiring Manager لمناقشة المشاريع والقرارات المعمارية
+جولات تقنية."
+Baseten,$13,9/25/2025,United States,San Francisco,Enterprise Tech,Bond\n Greylock Partners\n Institutional Venture Partners,Software Engineering (ML Infrastructure / Inference),"إتقان Python
+نمذجة البيانات (Data modeling)
+حل المشكلات البرمجية المرتبطة بتعلم الآلة والبنية التحتية لتشغيل النماذج (Inference).","التقديم بالـ CV
+مقابلة برمجة ونمذجة بيانات مع مهندس
+مقابلة تصميم وحس منتج مع مصمم
+مقابلة برمجة ثانية في مشاكل ML
+مقابلة أهداف وأولويات مع الإدارة العليا."
+Celonis,$13,6/26/2018,Germany,Munich,Enterprise Tech,Accel\n 83North,Software Engineering,"إتقان هياكل البيانات والخوارزميات
+الأنظمة المتزامنة والموزعة (Concurrent & Distributed Systems / Race conditions)
+التعامل مع APIs
+وكتابة كود قابل للصيانة ومختبر.","التقديم بالـ CV
+مكالمة Recruiter (30-60 دقيقة)
+اختبار تقني (HackerRank CRUD أو برمجة حية)
+مشروع منزلي (Take-home challenge) يتبعه نقاش تقني للكود
+جولة System Design
+جولة سلوكية نهائية."
+Faire,$12.59,10/30/2019,United States,San Francisco,Consumer & Retail,Khosla Ventures\n Forerunner Ventures\n Sequoia Capital,Software Engineering,إتقان أي لغة برمجة رئيسية (مثل Kotlin\n Python\n Java\n C#\n TypeScript\n React\n Swift) وحل مشكلات الخوارزميات وهياكل البيانات والتواصل الفعال باللغة الإنجليزية.,"التقديم بالـ CV
+مكالمة تعريفية
+تقييم تقني على CodeSignal (حوالي 70 دقيقة\n متاح خلال 14 يوماً)
+جولتان في البرمجة والخوارزميات (ساعة لكل جولة)
+مقابلة القيم (30 دقيقة)."
+Shield AI,$12.7,8/24/2021,United States,San Diego,Industrials,Andreessen Horowitz\n Homebrew\n Point72 Ventures,"Software Engineering
+ Embedded / Electrical Engineering",أساسيات الهندسة والبرمجيات المدمجة المطابقة للوصف الوظيفي والخبرة العملية الموثقة في المشاريع الهندسية.,"التقديم بالـ CV (يشترط غالباً تصريح عمل أمريكي / US Person للصناعات الدفاعية)
+فحص هاتفي تقني يغطي الأساسيات والمشاريع الموجودة في السيرة الذاتية
+جولات تقنية متخصصة."
+JUUL Labs,$12,12/20/2017,United States,San Francisco,Consumer & Retail,Tiger Global Management,"Software Engineering
+ Embedded
+ Testing (Tools & Test Engineer)","خبرة 2
+سنوات
+إتقان Python وBash
+خبرة إضافية في C/C\n
+أو JavaScript أو Rust
+أنظمة CI
+الأنظمة المدمجة وبروتوكولات SPI/UART/I2C
+أنظمة RTOS
+واختبارات Hardware-in-the-loop (HIL) وAWS/GCP.","التقديم بالـ CV (يشترط تصريح عمل قانوني في دولة التوظيف)
+مقابلات تقنية في بناء أنظمة الاختبار الآلي للهاردوير والفيرموير وتحليل البيانات."
+Bitmain Technologies,$12,2018-06-07,China,Beijing,Enterprise Tech,Coatue Management\n Sequoia Capital China\n IDG Capital,"Software Engineering
+ Embedded (Embedded Software Engineer)",تطوير البرمجيات المدمجة (Embedded Software) المرتبطة بالعتاد وأنظمة الحوسبة المتخصصة.,التقديم بالـ CV عبر بوابات التوظيف الرسمية للشركة.
+Cyera,$12,2024-09-04,United States,New York,Enterprise Tech,Accel\n CyberStarts\n Sequoia Capital,Software Engineering (Cloud / Data Security),"إتقان SQL ولغات البرمجة/السكربت مثل Python
+خبرة عملية 3
+سنوات في قواعد البيانات والبنية التحتية السحابية (Networking\n IAM)
+التعامل مع APIs
+ومفاهيم أمن البيانات السحابية (DLP\n DSPM/CSPM).","التقديم بالـ CV
+مقابلات تقنية وتطبيقية تركز على البنية التحتية السحابية\n قواعد البيانات\n وأمن المعلومات."
+GoodLeap,$12,10/13/2021,United States,Roseville,Financial Services,New Enterprise Associates\n BDT Capital Partners\n Davidson Kempner Capital Management,Software Engineering,مهارات تطوير البرمجيات وحل المشكلات التقنية ضمن قطاع التكنولوجيا المالية.,"التقديم بالـ CV
+عملية مقابلات مكونة في المتوسط من جولتين وتستغرق من أسبوع إلى أسبوعين للحصول على رد."
+Temporal,$12.55,2/16/2022,United States,Bellevue,Enterprise Tech,Amplify Partners\n Addition\n Madrona Venture Group,Software Engineering (Distributed Systems),"البرمجة المتزامنة وغير المتزامنة (Concurrency & Asynchronous cancellation)
+بناء الأنظمة الموزعة المتينة (Durable replay & Idempotency)
+وتصميم الأنظمة.","التقديم بالـ CV
+فحص تقني في البرمجة المتزامنة وتصميم الأنظمة
+جولات تقنية عميقة في موثوقية الأنظمة الموزعة والتعامل مع الأعطال."
+SambaNova Systems,$11,4/13/2021,United States,San Jose,Enterprise Tech,Walden International\n Google Ventures\n Intel Capital,Software Engineering (AI Systems / Deployment),"نشر أحمال الذكاء الاصطناعي على السحابة (AWS\n Azure\n GCP)
+الحاويات والتنسيق (Docker\n Kubernetes)
+أدوات MLOps
+ومعرفة بمسرعات الذكاء الاصطناعي أو CUDA وvLLM/SGLang.","التقديم عبر نموذج التقديم لكل وظيفة على حدة بالـ CV
+مقابلات تقنية ومعمارية في نشر أنظمة الذكاء الاصطناعي على نطاق واسع."
+Base Power,$13,2025-08-10,United States,Austin,Industrials,Addition\n 137 Ventures,"Software Engineering
+ Embedded (Firmware / Embedded Software)","خبرة 5
+سنوات في البرمجيات المدمجة (Bare-metal أو RTOS)
+إتقان C أو C\n
+أو Rust
+العمل مع المتحكمات الدقيقة (Microcontrollers) وEmbedded Linux
+تحديثات OTA
+ممارسات TDD وCI/CD
+ومعايير السلامة (UL1998/UL1741).","التقديم بالـ CV (العمل حضوري في Austin\n TX)
+مراجعات كود ومقابلات تقنية عميقة في معمارية الفيرموير والتفاعل المباشر مع الهاردوير وإلكترونيات القوى."
+Whatnot,$20,9/16/2021,United States,Marina del Rey,Consumer & Retail,Y Combinator\n Andreessen Horowitz\n Wonder Ventures,Software Engineering (Frontend / Backend / Product),"هياكل البيانات والخوارزميات (Strings\n Arrays\n Graphs\n DP)
+تصميم الأنظمة عالية المستوى (Notifications\n Messaging)
+كتابة كود نظيف سريع
+وتحليل وتطوير تجربة المنتج (Product Sense).","التقديم بالـ CV
+5 جولات رئيسية: خوارزميات (DSA)
+تصميم أنظمة (System Design)
+برمجة تطبيقية
+جولة Product Sense لنقد وتحسين تطبيق Whatnot
+جولة سلوكية
+جولة تنفيذية نهائية وتقديم 2-3 مراجع مهنية."
+ElevenLabs,$22,01/22/2024,United States,New York,Enterprise Tech,Andreessen Horowitz\n Credo Ventures\n Sequoia Capital,Software Engineering (Full-stack / AI),"لا تشترط شهادات جامعية أو خبرة رسمية محددة؛ المعيار الأساسي هو تقديم مشاريع حقيقية منشورة (Production artifacts / GitHub / Designs)
+التفكير من المبادئ الأولى (First principles)
+والملكية الكاملة للنتائج.","التقديم بالـ CV ورابط GitHub والمشاريع المنشورة (تستغرق 4-5 أسابيع أو أسبوعين عبر Referral)
+مكالمة Recruiter
+اختبار برمجة حي على CoderPad (90 دقيقة)
+جولة Product Decomposition (45-60 دقيقة لتحويل مشكلة إلى تصميم متكامل)."
+Oura,$11,2022-05-04,Finland,Oulu,Healthcare & Life Sciences,Forerunner Ventures\n Lifeline Ventures\n MSD Capital,"Software Engineering
+ Embedded (Firmware / RTOS / Zephyr)
+ Testing (Test Automation)","تطوير البرمجيات المدمجة للأجهزة منخفضة الطاقة جداً (Low-power wearables)
+أنظمة RTOS وZephyr
+بروتوكولات الاتصال SPI وI2C
+تشغيل اللوحات والحساسات (Board & Sensor bring-up)
+وأتمتة الاختبارات.","التقديم حصرياً عبر صفحة الوظائف الرسمية لـ Oura بالـ CV
+مقابلات تقنية في تصميم الأنظمة منخفضة الطاقة\n تعريفات الحساسات\n وتوسيع تغطية الاختبارات الآلية."
+Notion,$11,2020-01-04,United States,San Francisco,Enterprise Tech,Index Ventures\n Draft Ventures\n Felicis Ventures,Software Engineering,"بناء وشحن ميزات برمجية حقيقية
+فهم الأنظمة التعاونية (Collaborative systems)
+كتابة كود نظيف ومقروء مع شرح خطوات التفكير بصوت عالٍ
+واستخدام أدوات العمل التعاوني.","التقديم بالـ CV
+مكالمة Recruiter (30 دقيقة تشمل نقاشاً حول استخدامك لأدوات العمل التعاوني)
+فحص تقني هاتفي (45-60 دقيقة لمشكلة خوارزميات متوسطة)
+جولات Onsite عملية في تصميم الأنظمة والبرمجة والذكاء الاصطناعي."
+Checkout.com,$11,2019-02-05,United Kingdom,London,Financial Services,Tiger Global Management\n Insight Partners\n DST Global,"Software Engineering
+ Testing (Testing Strategy)","مبادئ SOLID
+استراتيجيات الاختبار (Testing strategy)
+الوعي السحابي (Cloud awareness)
+وتصميم أنظمة الدفع المرنة (Idempotency\n Retries\n Circuit breakers\n PCI-DSS).","التقديم بالـ CV
+5 جولات (3-6 أسابيع): مكالمة Recruiter (30 دقيقة)
+مقابلة مدير تقني (45-60 دقيقة)
+تقييم برمجي (اختيار بين مشروع منزلي 5-8 ساعات مع مراجعة أو جلسة Live pairing 60-90 دقيقة)
+جولة System Design
+جولة القيم."
+Airwallex,$11,3/25/2019,Singapore,,Financial Services,DST Global\n Sequoia Capital China\n Tencent Holdings,Software Engineering,"البرمجة
+تصميم الأنظمة المالية والسجلات المحاسبية (Ledger system design)
+اختبار صحة المعاملات المالية
+واتخاذ القرارات المعمارية تحت القيود.","التقديم بالـ CV
+4 جولات تستغرق 3-5 أسابيع تشمل البرمجة (Coding)\n تصميم أنظمة السجلات المالية (Ledger System Design)\n التفاعل مع الفريق (Team Engagement)\n والجولة السلوكية."
+Supabase,$10.65,4/22/2025,United States,San Francisco,Enterprise Tech,Accel\n Coatue\n Craft Ventures,Software Engineering,هندسة البرمجيات وتصميم الأنظمة وقواعد البيانات السحابية.,"التقديم بالـ CV
+3 إلى 4 جولات: مكالمة Recruiter أو Hiring Manager
+جولة أو جولتان تقنيتان في البرمجة وتصميم الأنظمة (System Design)."
+Alchemy,$10.20,10/28/2021,United States,San Francisco,Enterprise Tech,DFJ Growth Fund\n Coatue Management\n Addition,Software Engineering,"البرمجة تحت الضغط
+تحسين استعلامات قواعد البيانات والفهارس (Indexes)
+البرمجة كائنية التوجه (OOP)
+وتصميم الأنظمة القابلة للتوسع (Partitioning & Consistency).","التقديم بالـ CV
+مكالمة Recruiter أولية
+مقابلة تقنية هاتفية
+مقابلة Onsite شاملة تتضمن جولات متعددة في البرمجة وتصميم الأنظمة والمقابلات السلوكية."
+Quince,$10.1,7/29/2025,United States,San Francisco,Enterprise Tech,8VC\n Notable Capital,"Software Engineering
+ Testing (SDET / Staff SDET)","إتقان Java أو Python
+هياكل البيانات والخوارزميات (Arrays\n Sliding Window)
+التصميم منخفض المستوى (LLD) والتزامن (Concurrency)
+والخدمات المصغرة (Microservices) وأتمتة الاختبارات (SDET).","التقديم بالـ CV (يفضل عبر Referral)
+3 جولات رئيسية عن بُعد تستغرق 1-2 أسبوع: جولة Screening (60 دقيقة برمجة
+نقاش LLD)
+جولة DSA (60 دقيقة)
+جولة Low-Level Design (60 دقيقة)."
+Bilt Rewards,$10.75,10/25/2022,United States,New York,Financial Services,Camber Creek\n Kairos HQ\n Fifth Wall Ventures,"Software Engineering
+ Testing (Unit Testing)","إتقان Java وSQL (PostgreSQL)
+بناء HTTP clients مع Retry/Exponential backoff وIdempotency
+معالجة الملفات والبيانات على دفعات
+وكتابة اختبارات الوحدة (Unit tests) للحالات الحدية.","التقديم بالـ CV (مع تجهيز إجابة مرتبطة بنظام نقاط الإيجار والمكافآت)
+مشروع منزلي (Take-home) يتضمن اختبارات وحدة وملف README
+مقابلات تقنية في SQL وتصميم الأنظمة والمقابلات السلوكية."
+Colossal,$10.2,1/31/2023,United States,Austin,Healthcare & Life Sciences,Animal Capital\n Breyer Capital\n In-Q-Tel,Software Engineering,"هندسة البرمجيات وهياكل البيانات والخوارزميات وتصميم الأنظمة
+مع إمكانية وجود مشاريع أو اختبارات تطبيقية مرتبطة بمجال التقنية الحيوية.","التقديم عبر الموقع الرسمي بالـ CV
+مكالمة Recruiter (20-30 دقيقة)
+تقييم تقني (45-60 دقيقة على CoderPad/HackerRank أو مشروع منزلي)
+جولات Onsite تقنية وسلوكية (تستغرق 4-8 أسابيع)."
+Crusoe,$30.9,4/21/2022,United States,Denver,Industrials,Bain Capital Ventures\n Founders Fund\n Winklevoss Capital,Software Engineering (Cloud / AI Infrastructure),"إتقان لغة Go (المفضلة) بالإضافة إلى Rust وC\n\n
+بناء أنظمة التحكم السحابية (Control planes)
+جدولة وحدات معالجة الرسوميات (GPU scheduling)
+وتحمل الأعطال.","التقديم بالـ CV
+7 مراحل تستغرق 2-4 أسابيع: مكالمة Recruiter (30 دقيقة)
+تقييم أونلاين (لبعض الأدوار)
+مقابلة Hiring Manager (30 دقيقة)
+جولة Coding (60 دقيقة)
+عرض مشروع سابق
+جولة System Design (60 دقيقة)
+جولة سلوكية."
+Gusto,$10,12/18/2015,United States,San Francisco,Financial Services,General Catalyst Partners\n Google Ventures\n Kleiner Perkins Caufield & Byers,Software Engineering,"إتقان SQL المتقدم
+هياكل البيانات والخوارزميات
+نمذجة البيانات (Data Modeling)
+والأنظمة المتزامنة والموزعة (Concurrent & Distributed Systems).","التقديم بالـ CV
+اختبار أونلاين على HackerRank/CodeSignal
+مكالمة Recruiter
+فحص تقني (Live coding)
+جولات تصميم ونمذجة بيانات
+مقابلات سلوكية حول قيم الشركة."
+Talkdesk,$10,2018-03-10,United States,San Francisco,Enterprise Tech,DJF\n Salesforce Ventures\n Storm Ventures,Software Engineering,"إتقان JavaScript
+هياكل البيانات
+هندسة الـ Backend
+تصميم REST APIs
+أنماط التصميم (Design Patterns)
+وإدارة المشاريع.","التقديم بالـ CV
+4 جولات رئيسية: فحص أولي مع Recruiter
+تقييمات تقنية أو مشروع منزلي (Take-home)
+مرحلة دراسة حالة عملية (Case Study)
+نقاش نهائي مع القيادة."
+Neuralink,$9.65,7/30/2021,United States,Fremont,Healthcare & Life Sciences,Craft Ventures\n Founders Fund\n VY Capital,"Software Engineering
+ Embedded (Firmware / Low-level C)","للبرمجيات المدمجة: البرمجة منخفضة المستوى بلغة C
+معمارية الحاسوب ومقايضات الأداء والطاقة والمساحة (PPA)؛ وللبرمجيات العامة: هياكل البيانات
+SQL
+وأنماط التصميم والتعلم الآلي.","التقديم بالـ CV (مع التأكد من إمكانية الانتقال لمقر العمل والسفر الدولي)
+5 مراحل تستغرق 5-8 أسابيع: مكالمة Recruiter
+نقاش عميق مع Hiring Manager حول مشاريعك
+مشروع منزلي (Take-home لمدة أسبوع)
+عرض تقديمي (Panel)
+جولة كودينج وأسئلة منخفضة المستوى."
+Saronic Technologies,$9.25,07/19/2024,United States,Austin,Industrials,8VC\n Caffeinated Capital\n Andreessen Horowitz,"Software Engineering
+ Embedded (Embedded / Linux Environments)","تطوير برمجيات الأنظمة ذاتية القيادة (Autonomy software)
+بيئات Embedded Linux
+تحسين الذاكرة للأنظمة محدودة الموارد
+وبروتوكولات الاتصال منخفضة النطاق الترددي.","التقديم بالـ CV (يُفضل تصريح عمل أمريكي لقطاع الأنظمة الدفاعية/البحرية)
+4 مراحل تستغرق 3-5 أسابيع: مكالمة Recruiter
+تقييمات تقنية وكودينج حي
+عروض تقنية لمشاريع سابقة
+زيارة ميدانية (Onsite)."
+N26,$9.23,01/10/2019,Germany,Berlin,Financial Services,Redalpine Venture Partners\n Earlybird Venture Capital\n Valar Ventures,"Software Engineering
+ Testing (Bug fixing & Test cases)","حل مشكلات الخوارزميات وهياكل البيانات
+اكتشاف الأخطاء في كود مكتوب مسبقاً وإضافة حالات اختبار مفقودة (Fix failing tests & add test cases)
+والتعامل مع التزامن في قواعد البيانات.","التقديم بالـ CV
+6 جولات تستغرق 3-6 أسابيع: مكالمة تعريفية
+تقييم برمجي على Codility أو HackerRank
+جولات تقنية في تصحيح الأخطاء وكتابة الاختبارات وتصميم الأنظمة
+مقابلات سلوكية."
+Polymarket,$9,10/07/2025,United States,New York,Financial Services,1789 Capital\n Founders Fund,Software Engineering,"بناء أنظمة Backend عالية الإنتاجية
+هياكل بيانات دفاتر الأوامر (Order books) والتزامن
+تكامل البلوكشين (Polygon)
+وخطوط بيانات الأسعار اللحظية.","التقديم بالـ CV (معظم الأدوار الهندسية حضورية في نيويورك)
+6 مراحل تستغرق 2-4 أسابيع: مكالمة Recruiter (30 دقيقة)
+فحص تقني حي (45-60 دقيقة)
+جولة Coding (60 دقيقة)
+جولة System Design (60 دقيقة)
+نقاش مشاريع سابقة
+جولة سلوكية."
+Tanium,$9,3/31/2015,United States,Kirkland,Enterprise Tech,Andreessen Horowitz\n Nor-Cal Invest\n TPG Growth,Software Engineering,"هياكل البيانات والخوارزميات
+SQL
+تصميم الأنظمة (Rate-limiting\n Client-server sync)
+تشفير البيانات
+واستكشاف اختناقات بروتوكولات الشبكات (Network protocol troubleshooting).","التقديم بالـ CV
+5 مراحل تستغرق 4-6 أسابيع: مكالمة Recruiter
+جولات تقنية (Coding & Debugging)
+جولة System Design
+مقابلة سلوكية
+قرار نهائي من القيادة."
+Vinted,$9.39,11/27/2019,Lithuania,Vilnius,Consumer & Retail,Accel\n Insight Partners\n Burda Principal Investments,Software Engineering,هندسة البرمجيات وحل المشكلات التقنية والعمل ضمن بيئة عمل هجينة.,"التقديم بالـ CV
+5 مراحل رسمية: مقابلة Talent Acquisition
+مقابلة Hiring Manager
+مهمة عملية (Assignment)
+مقابلة Panel لمراجعة المهمة والخبرة التقنية
+جولة تقييم نهائية للثقافة والقيم."
+Niantic,$9,11/24/2017,United States,San Francisco,Media & Entertainment,Nintendo\n Google\n Pokemon Company International\n Spark Capital,Software Engineering,"إتقان هياكل البيانات والخوارزميات (خاصة الرسوم البيانية Graphs وتدفقات البيانات)
+SQL
+والأنظمة المتزامنة والموزعة.","التقديم بالـ CV (يفضل عبر Referral)
+تواصل مع Recruiter
+فحص تقني حي لمدة 45-60 دقيقة على CodeSignal
+مقابلة Virtual Onsite من 3 جولات تقنية مكثفة."
+OYO Rooms,$9,9/25/2018,India,Gurugram,Consumer & Retail,SoftBank Group\n Sequoia Capital India\n Lightspeed India Partners,"Software Engineering
+ Testing (QA Engineer - Manual & Automation)","لأدوار QA: أساسيات الاختبار اليدوي وكتابة Test cases
+دورة حياة الأخطاء (Bug life cycle)
+اختبار APIs باستخدام Postman
+أتمتة الاختبارات بـ Selenium WebDriver وAppium
+واستعلامات SQL للتحقق من البيانات
+بالإضافة لجولة برمجة.","التقديم بالـ CV
+4 جولات: اختبار أونلاين (أسئلة منطقية ومفاهيم اختبار)
+مقابلة تقنية أولى (اختبار يدوي وتصميم حالات اختبار)
+مقابلة تقنية ثانية (أتمتة\n Postman\n SQL\n وبرمجة)
+جولة HR وإدارة."
+Rapyd,$8.75,12/03/2019,United Kingdom,London,Financial Services,Target Global\n General Catalyst\n Durable Capital Partners,"Software Engineering
+ Testing / Bugfixing","الخوارزميات وهياكل البيانات (DFS\n Arrays)
+تصميم الأنظمة وقواعد البيانات وتحسين الفهارس المجزأة
+وإصلاح الأخطاء (Bug squash / Bugfixing).","التقديم بالـ CV
+جولات في البرمجة (Coding)\n إصلاح الأخطاء (Bug squash)\n تصميم الأنظمة والمعمارية\n والنقاشات السلوكية."
+Wayve,$9,05/06/2024,United Kingdom,London,Enterprise Tech,,"Software Engineering
+ Embedded / Embodied AI","إتقان لغة Python
+تطوير أنظمة الذكاء الاصطناعي المدمج للقيادة الذاتية (Embodied AI)
+دمج بيانات الحساسات (Sensor fusion)
+وتصميم خطوط نقل البيانات عالية التردد من المركبات
+وتحديد الأسباب الجذرية للأعطال (Root Cause Analysis).","التقديم بالـ CV باللغة الإنجليزية
+5 جولات: مكالمة Recruiter
+جولة Coding Screen
+جولة System Design
+جولة Onsite Coding & Debugging
+جولة سلوكية/قيادية."
+Chainalysis,$8.60,11/23/2020,United States,New York,Financial Services,Addition\n Benhcmark\n Accel,Software Engineering,"الخوارزميات وتحسين تعقيد الكود
+تصميم الأنظمة عالية الإنتاجية (ملايين المعاملات في الثانية)
+ومعرفة بتقنيات البلوكشين والعملات الرقمية.","التقديم بالـ CV
+مكالمة فحص أولية مع Recruiter
+مقابلات تقنية متعددة تشمل تقييمات البرمجة وتصميم الأنظمة ومقابلات سلوكية."
+Agile Robots,$8.5,09/09/2021,Germany,Munich,Industrials,Hillhouse Capital Management\n Sequoia Capital China\n Linear Venture,"Software Engineering
+ Embedded / Robotics","دمج الأنظمة الروبوتية (الهاردوير
+الحساسات
+التحكم في الحركة Motion control
+والذكاء الاصطناعي)
+حل المشكلات الصناعية
+والالتزام بمعايير السلامة والاختبار والتكرارية.","التقديم بالـ CV (التأكد من متطلبات تصريح العمل في ألمانيا/أوروبا)
+5 مراحل: مكالمة Recruiter
+مقابلة Hiring Manager
+جولة تقنية/Portfolio
+نقاش متعدد التخصصات (Panel)
+جولة ملاءمة نهائية."
+Gopuff,$8.5,10/08/2020,United States,Philadelphia,Consumer & Retail,Accel\n SoftBank Group\n Anthos Capital,Software Engineering,"كتابة كود نظيف وإعادة هيكلته (Refactoring)
+استعلامات SQL والتعامل مع التزامن في المعاملات (Transactions & Locking)
+وتصميم الأنظمة الموزعة والخدمات المصغرة.","التقديم بالـ CV
+3 مراحل تستغرق 3-5 أسابيع: مكالمة Recruiter
+فحص تقني هاتفي (Coding)
+مقابلة Virtual Onsite متعددة الجولات (Coding\n SQL\n System Design\n Debugging\n Behavioral)."
+Personio,$8.50,1/19/2021,Germany,Munich,Enterprise Tech,Global Founders Capital\n Nortzone Ventures\n Picus Capital,Software Engineering,"إتقان Ruby أو TypeScript
+حل المشكلات الخوارزمية (LeetCode-medium)
+تصميم الأنظمة الموزعة
+وربط الحلول التقنية بنتائج الأعمال.","إرسال CV وCover Letter باللغة الإنجليزية متوافقين مع الوصف الوظيفي
+5 جولات: مكالمة Recruiter
+جولة Coding Screen
+جولة System Design
+جولة Onsite Coding
+جولة سلوكية/قيادية."
+SumUp,$8.50,7/16/2019,United States,Wilmington,Financial Services,American Express Ventures\n Goldman Sachs\n Bain Capital Credit,Software Engineering,"إتقان لغة Go (Golang)
+قواعد البيانات SQL
+تصميم الأنظمة (System Design)
+وإعادة هيكلة الأنظمة القديمة (Legacy refactoring) مع الحفاظ على استمرارية الخدمة.","التقديم بالـ CV
+فحص أولي
+تقييمات تقنية ومعمارية (Coding\n SQL\n System Design)
+نقاشات ملاءمة الفريق والثقافة."

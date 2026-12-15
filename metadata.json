@@ -1,0 +1,6 @@
+{
+  "name": "Masar QA — Study & Career Planner",
+  "description": "Calm bilingual study planner, ISTQB backward roadmap, ITI tracker, Kanban board, target companies skills-gap explorer, AI document/decision tools, and Google Sheets sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
