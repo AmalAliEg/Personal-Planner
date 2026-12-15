@@ -5,6 +5,7 @@ import {
   signInWithPopup,
   signOut,
   onAuthStateChanged,
+  type Auth,
   type User,
 } from 'firebase/auth';
 import firebaseConfig from '../../firebase-applet-config.json';
@@ -14,8 +15,13 @@ const WORKSPACE_SCOPES = [
   'https://www.googleapis.com/auth/drive.readonly',
 ];
 
-const app = getApps().length > 0 ? getApps()[0] : initializeApp(firebaseConfig);
-const auth = getAuth(app);
+let auth: Auth | null = null;
+try {
+  const app = getApps().length > 0 ? getApps()[0] : initializeApp(firebaseConfig);
+  auth = getAuth(app);
+} catch {
+  auth = null;
+}
 
 // Strictly in-memory OAuth access token cache — NEVER persisted to localStorage or sessionStorage.
 let cachedAccessToken: string | null = null;
@@ -34,6 +40,10 @@ export function getAccessToken(): string | null {
 }
 
 export function initAuth(callback: (user: User | null) => void): () => void {
+  if (!auth) {
+    callback(null);
+    return () => {};
+  }
   return onAuthStateChanged(auth, (user) => {
     if (!user) {
       setAccessToken(null, 0);
@@ -43,6 +53,9 @@ export function initAuth(callback: (user: User | null) => void): () => void {
 }
 
 export async function signInWithGoogleWorkspace(): Promise<{ user: User; token: string }> {
+  if (!auth) {
+    throw new Error('Firebase Auth is not initialized for this host.');
+  }
   const provider = new GoogleAuthProvider();
   WORKSPACE_SCOPES.forEach((s) => provider.addScope(s));
   provider.setCustomParameters({ prompt: 'consent' });
@@ -66,7 +79,9 @@ export async function refreshWorkspaceToken(): Promise<string> {
 
 export async function signOutGoogleWorkspace(): Promise<void> {
   setAccessToken(null, 0);
-  await signOut(auth);
+  if (auth) {
+    await signOut(auth);
+  }
 }
 
 export interface DriveSpreadsheetItem {

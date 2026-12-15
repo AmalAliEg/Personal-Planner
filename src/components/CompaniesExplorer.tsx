@@ -97,6 +97,13 @@ export function CompaniesExplorer({
         }),
       });
 
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        throw new Error(
+          'AI Company Fit requires the live server backend and is not available on static hosting (GitHub Pages).',
+        );
+      }
+
       const data = (await res.json()) as CompanyFitDecision & { error?: string };
       if (!res.ok) {
         throw new Error(data.error || `Server error (${res.status})`);

@@ -104,6 +104,13 @@ export function DocsAndSheetsPanel({
         body: formData,
       });
 
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        throw new Error(
+          'AI Document Analyzer requires the live server backend and is not available on static hosting (GitHub Pages).',
+        );
+      }
+
       const data = (await res.json()) as {
         error?: string;
         answer?: string;

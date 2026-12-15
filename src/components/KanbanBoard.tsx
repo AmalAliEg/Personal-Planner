@@ -79,6 +79,13 @@ export function KanbanBoard({
         }),
       });
 
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        throw new Error(
+          'AI Priority Triage requires the live server backend and is not available on static hosting (GitHub Pages).',
+        );
+      }
+
       const data = (await res.json()) as {
         error?: string;
         results?: TriageRecommendation[];
